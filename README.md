@@ -20,7 +20,8 @@
 - edgecase2 = ["-2", "0", "5", "8"] // Expected Output: [0, 4, 25, 64] 
 - edgecase3 = 3 // Expected Output: Error  
 
-
+### Flowchart
+![alt text](https://github.com/amdemw206-coder/FinacialGrowthFunction_AD311/blob/main/screenshots/TIPW6.drawio.png)
 
 
 
